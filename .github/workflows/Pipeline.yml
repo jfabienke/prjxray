@@ -5,6 +5,7 @@ on:
     secrets:
       LICENSE_TUNNEL_KEY_DATA:
         required: false
+  workflow_dispatch:
 
 jobs:
 
